@@ -1,0 +1,9 @@
+pandas
+numpy
+xgboost
+joblib
+scikit-learn
+streamlit
+torch
+torchvision
+pillow
