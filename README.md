@@ -1,8 +1,8 @@
 # 📈 AI Demand Prediction Engine
 
 **Candidate:** Aditya Singh  
-**Mobile:** [Insert your mobile number]  
-**Email:** [Insert your email address]  
+**Mobile:** 8769627165  
+**Email:** singh0912aditya@gmail.com 
 
 ---
 
